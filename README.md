@@ -21,12 +21,10 @@ This template is mainly designed for **students, developers, and beginners** who
 ## Project Structure
 
 ```text
-Protfolio/
-├── CSS/
-│   └── style.css
-├── JS/
-│   └── script.js
-└── index.html
+Protfolio-Website-For-Students/
+├── index.html
+├── style.css
+└── script.js
 ```
 
 ## How to Use
@@ -36,7 +34,7 @@ Protfolio/
 You can either download the ZIP file or clone the repository using Git:
 
 ```bash
-git clone https://github.com/adarshyadav074/Protfolio-Website-For-Students.git
+git clone https://github.com/devxsploit/Protfolio-Website-For-Students.git
 ```
 
 You can also open the repository directly:
@@ -76,17 +74,15 @@ After the AI generates the customized code:
 
 1. Copy the generated `index.html` code.
 2. Replace the existing `index.html` with the new code.
-3. Keep the `CSS` and `JS` folders unchanged unless you specifically want to modify the design or functionality.
+3. Keep `style.css` and `script.js` beside `index.html` unless you specifically want to modify the design or functionality.
 
 Your folder structure should remain:
 
 ```text
-Protfolio/
-├── CSS/
-│   └── style.css
-├── JS/
-│   └── script.js
-└── index.html
+Protfolio-Website-For-Students/
+├── index.html
+├── style.css
+└── script.js
 ```
 
 ### 4. Test Your Website
